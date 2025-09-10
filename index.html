@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator PPh Pasal 17</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kalkulator PPh Pasal 17</h1>
+            <p class="subtitle">Hitung Pajak Penghasilan sesuai tarif progresif terbaru</p>
+        </header>
+
+        <div class="calculator-card">
+            <div class="input-section">
+                <label for="income">Penghasilan Bruto per Tahun (Rp)</label>
+                <input type="text" id="income" placeholder="Masukkan penghasilan tahunan" autocomplete="off">
+                <button id="calculate-btn">Hitung Pajak</button>
+            </div>
+
+            <div class="result-section" id="result-section" style="display: none;">
+                <h3>Hasil Perhitungan</h3>
+                <div class="result-item">
+                    <span class="label">Penghasilan Bruto:</span>
+                    <span class="value" id="gross-income">Rp 0</span>
+                </div>
+                <div class="result-item">
+                    <span class="label">Total PPh Pasal 17:</span>
+                    <span class="value highlight" id="total-tax">Rp 0</span>
+                </div>
+                <div class="result-item">
+                    <span class="label">Penghasilan Neto:</span>
+                    <span class="value" id="net-income">Rp 0</span>
+                </div>
+                <div class="result-item">
+                    <span class="label">Tarif Efektif:</span>
+                    <span class="value" id="effective-rate">0%</span>
+                </div>
+            </div>
+
+            <div class="breakdown-section" id="breakdown-section" style="display: none;">
+                <h3>Rincian Perhitungan per Lapisan</h3>
+                <div id="tax-breakdown"></div>
+            </div>
+        </div>
+
+        <div class="tax-brackets">
+            <h3>Tarif PPh Pasal 17</h3>
+            <div class="bracket-grid">
+                <div class="bracket-item">
+                    <div class="bracket-range">Rp 0 - Rp 60.000.000</div>
+                    <div class="bracket-rate">5%</div>
+                </div>
+                <div class="bracket-item">
+                    <div class="bracket-range">Rp 60.000.001 - Rp 250.000.000</div>
+                    <div class="bracket-rate">15%</div>
+                </div>
+                <div class="bracket-item">
+                    <div class="bracket-range">Rp 250.000.001 - Rp 500.000.000</div>
+                    <div class="bracket-rate">25%</div>
+                </div>
+                <div class="bracket-item">
+                    <div class="bracket-range">Rp 500.000.001 - Rp 5.000.000.000</div>
+                    <div class="bracket-rate">30%</div>
+                </div>
+                <div class="bracket-item">
+                    <div class="bracket-range">Di atas Rp 5.000.000.000</div>
+                    <div class="bracket-rate">35%</div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Kalkulator ini menggunakan tarif PPh Pasal 17 sesuai peraturan perpajakan Indonesia</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
